@@ -31,9 +31,3 @@ A close-fitting base layer, then a suit strapped at the arms, waist, legs and fe
 ### 4. Keep a log from the first day
 
 Photos were taken at each step (**Photo**), and the project is meant as a log (**Told**).
-
-## Still to write in my own words
-
-- What do I want to make with this?
-- Why a suit rather than camera-based capture?
-- What confused me on the first day?
