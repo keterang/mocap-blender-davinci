@@ -18,7 +18,6 @@ A log of figuring out the Rokoko motion capture suit and gloves, bringing the an
 - [Where it stands](#where-it-stands)
 - [Equipment](#equipment)
 - [Roadmap](#roadmap)
-- [Open questions](#open-questions)
 - [Repository layout](#repository-layout)
 - [License](#license)
 
@@ -61,9 +60,9 @@ DaVinci Resolve does the post effects work, the job people often use After Effec
 **Stage 1: capture**
 - [x] Unbox
 - [x] Try on gloves and suit
-- [ ] Measure and create an actor profile
-- [ ] Set up Wi-Fi and power
-- [ ] Calibrate
+- [x] Measure and create an actor profile
+- [x] Set up Wi-Fi and power
+- [x] Calibrate
 - [ ] Record a range-of-motion take
 
 **Stage 2: Blender**
@@ -76,13 +75,6 @@ DaVinci Resolve does the post effects work, the job people often use After Effec
 - [ ] Render an image sequence
 - [ ] Composite and grade
 - [ ] Deliver a finished shot
-
-## Open questions
-
-- [ ] Smartgloves or Smartgloves II?
-- [ ] When did the gear arrive, and had I captured anything before Dec 3, 2026?
-- [ ] Which character will I retarget to?
-- [ ] Software versions and computer.
 
 ## Repository layout
 
