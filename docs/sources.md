@@ -15,7 +15,3 @@ Checked on 2026-12-03.
 | [ACES for 3D renders in Resolve](https://lesterbanks.com/2023/06/an-aces-workflow-for-3d-renders-in-davinci-resolve/) | Color | Search summary |
 
 The add-on's page shows LGPL-3.0 in one place and MIT in another. Check its license file before reusing code.
-
-## Style references
-
-[ZSWatch](https://github.com/ZSWatch/ZSWatch), [superpowers](https://github.com/obra/superpowers), [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) and [nginx](https://github.com/nginx/nginx).
