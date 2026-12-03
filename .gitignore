@@ -1,0 +1,17 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Blender
+*.blend1
+*.blend2
+__pycache__/
+
+# Large renders and caches; use releases or Git LFS for anything shared
+renders/
+cache/
+*.exr
+
+# Unredacted originals must never be committed
+originals/
