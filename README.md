@@ -15,7 +15,6 @@ A log of figuring out the Rokoko motion capture suit and gloves, bringing the an
 ## Table of contents
 
 - [The pipeline](#the-pipeline)
-- [How to read this repository](#how-to-read-this-repository)
 - [Where it stands](#where-it-stands)
 - [Equipment](#equipment)
 - [Roadmap](#roadmap)
@@ -34,16 +33,6 @@ flowchart LR
 ```
 
 DaVinci Resolve does the post effects work, the job people often use After Effects for. After Effects itself is not part of this pipeline. (**Told**)
-
-## How to read this repository
-
-| Tag | Meaning |
-|---|---|
-| **Told** | From my own description of the project |
-| **Photo** | Visible in a photo in [`media/`](media/README.md) |
-| **Source** | From a page listed in [`docs/sources.md`](docs/sources.md) |
-| **Inferred** | A reasonable reading of the evidence that I have not confirmed |
-| **Plan** | Not done yet |
 
 ## Where it stands
 
